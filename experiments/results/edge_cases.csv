@@ -1,0 +1,3 @@
+case,detail
+zero_capacity_dp,"urgency=0, weight=0"
+cutoff_camp_C12,unreachable=['C12']

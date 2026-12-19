@@ -1,0 +1,61 @@
+request_id,camp_id,item,weight_kg,severity,people,hours_waiting
+1,C12,Water,199,5,156,44
+2,C2,Food Rations,136,2,252,1
+3,C12,Hygiene Packs,92,5,111,65
+4,C2,Hygiene Packs,101,5,331,26
+5,C3,Food Rations,220,2,296,68
+6,C1,Generators,107,4,29,15
+7,C6,Food Rations,86,1,143,11
+8,C2,Hygiene Packs,149,1,292,17
+9,C3,Hygiene Packs,146,5,104,34
+10,C9,Generators,133,2,296,26
+11,C12,Food Rations,127,3,244,67
+12,C8,Water,88,2,52,44
+13,C1,Generators,166,2,321,29
+14,C1,Water,206,1,137,9
+15,C1,Food Rations,43,5,141,36
+16,C11,Blankets,79,5,87,61
+17,C4,Blankets,231,4,117,13
+18,C2,Hygiene Packs,135,3,236,53
+19,C8,Hygiene Packs,38,1,51,52
+20,C12,Food Rations,229,1,147,25
+21,C4,Generators,139,2,236,24
+22,C5,Blankets,88,1,246,71
+23,C2,Water,191,5,27,12
+24,C4,Medical Kits,129,4,266,28
+25,C7,Water,67,4,21,50
+26,C5,Blankets,98,4,304,63
+27,C3,Medical Kits,100,2,49,70
+28,C1,Hygiene Packs,105,1,45,62
+29,C9,Generators,65,1,280,11
+30,C3,Water,177,1,140,52
+31,C2,Generators,88,5,324,6
+32,C10,Water,132,5,309,67
+33,C6,Food Rations,77,3,142,34
+34,C7,Medical Kits,196,3,254,41
+35,C2,Water,142,5,308,13
+36,C2,Generators,79,5,155,17
+37,C6,Water,87,3,165,21
+38,C8,Generators,205,3,333,68
+39,C1,Hygiene Packs,234,5,173,14
+40,C3,Food Rations,54,1,303,20
+41,C5,Food Rations,179,2,195,27
+42,C11,Hygiene Packs,92,5,270,33
+43,C1,Water,187,4,161,6
+44,C1,Food Rations,222,2,346,34
+45,C3,Hygiene Packs,138,5,238,72
+46,C1,Water,44,2,299,5
+47,C6,Generators,166,2,240,17
+48,C1,Food Rations,118,1,203,27
+49,C11,Medical Kits,195,1,201,72
+50,C7,Generators,216,2,141,21
+51,C3,Blankets,31,2,190,53
+52,C11,Hygiene Packs,232,2,156,21
+53,C12,Water,122,1,260,29
+54,C4,Blankets,114,3,136,29
+55,C1,Hygiene Packs,74,4,188,36
+56,C2,Food Rations,114,5,224,69
+57,C6,Water,54,3,111,34
+58,C1,Water,177,4,196,41
+59,C7,Generators,155,1,217,25
+60,C5,Water,206,4,20,67
